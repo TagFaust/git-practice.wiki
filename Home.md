@@ -3,3 +3,4 @@
 - [Архитектура (Architecture)](Architecture)
 - [Как внести вклад (Contributing)](Contributing)
 - [Частые вопросы (FAQ)](FAQ)
+- [Кирики]
